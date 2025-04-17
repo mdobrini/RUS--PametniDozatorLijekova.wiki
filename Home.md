@@ -60,15 +60,16 @@ Cilj projekta je izraditi pouzdani elektronički sustav koji će pomoći u pravi
 
 ## Funkcionalnosti korisničkog sučelja
 
-| Zahtjev | Opis                                                             | Prioritet |
-| ------- | ---------------------------------------------------------------- | --------- |
-| F-2.1   | Korisnik može postaviti vrijeme za svaki lijek pomoću tipkovnice | Visok     |
-| F-2.2   | Korisnik može pregledati sva postavljena vremena za lijekove     | Srednji   |
-| F-2.3   | Korisnik može ručno testirati dispenser mehanizam                | Nizak     |
-| F-2.4   | Uređaj prikazuje trenutno vrijeme i status na glavnom zaslonu    | Visok     |
-| F-2.5   | Uređaj prikazuje poruku kad je vrijeme za izdavanje lijeka       | Visok     |
-| F-2.6   | Korisnik može deaktivirati određeni raspored lijeka              | Srednji   |
-| F-2.7   | Korisnik može probuditi uređaj iz sleep moda pritiskom na tipku  | Visok     |
+| Zahtjev | Opis                                                                                                     | Prioritet |
+| ------- | -------------------------------------------------------------------------------------------------------- | --------- |
+| F-2.1   | Korisnik može postaviti vrijeme za svaki lijek pomoću tipkovnice                                         | Visok     |
+| F-2.2   | Korisnik može pregledati sva postavljena vremena za lijekove                                             | Srednji   |
+| F-2.3   | Korisnik može ručno testirati dispenser mehanizam                                                        | Nizak     |
+| F-2.4   | Uređaj prikazuje trenutno vrijeme i status na glavnom zaslonu                                            | Visok     |
+| F-2.5   | Uređaj prikazuje poruku kad je vrijeme za izdavanje lijeka                                               | Visok     |
+| F-2.6   | Korisnik može deaktivirati određeni raspored lijeka                                                      | Srednji   |
+| F-2.7   | Korisnik može probuditi uređaj iz sleep moda pritiskom na tipku                                          | Visok     |
+| F-2.8   | Korisnik može pritiskom na tipku za buđenje mijenjati način prikaza na zaslonu (upute/vrijeme do lijeka) | Srednji   |
 
 ## Funkcionalnosti mehanizma za izdavanje lijekova
 
