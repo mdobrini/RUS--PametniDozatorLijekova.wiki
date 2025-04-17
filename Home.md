@@ -10,6 +10,8 @@ Pokretanje projekta preko Wokwi simulatora: [Link na Wokwi projekt](https://wokw
 
 [Doxygen dokumentacija](https://mdobrini.github.io/RUS--PametniDozatorLjekova/)
 
+![image](https://github.com/user-attachments/assets/4fc8a4e5-c6d1-45f3-9fe0-c81da66f934f)
+
 ## Opis projekta
 
 Ovaj projekt je rezultat timskog rada u sklopu projektnog zadatka kolegija Razvoj ugradbenih sustava na Tehničkom veleučilištu u Zagrebu.
