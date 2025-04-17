@@ -1,14 +1,5 @@
 # Pametni Dozator Lijekova - Korisnički priručnik
 
-## Sadržaj
-
-1. [Korisničko sučelje](#korisničko-sučelje)
-2. [Postavljanje lijekova](#postavljanje-lijekova)
-3. [Pregled rasporeda lijekova](#pregled-rasporeda-lijekova)
-4. [Testiranje dozatora](#testiranje-dozatora)
-5. [Štednja energije](#štednja-energije)
-6. [Postupak izdavanja lijekova](#postupak-izdavanja-lijekova)
-
 ## Korisničko sučelje
 
 ### Prikaz na zaslonu
