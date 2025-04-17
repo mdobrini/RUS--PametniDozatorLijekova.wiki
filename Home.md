@@ -4,4 +4,4 @@
 
 ### Pametni dozator lijekova - Automatski sustav za izdavanje lijekova u određeno vrijeme
 
-__Članovi tima: Mislav Dobrinić, Matej Ledinski__
+_Članovi tima: Mislav Dobrinić, Matej Ledinski_
